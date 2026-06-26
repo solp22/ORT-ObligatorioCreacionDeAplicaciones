@@ -1,0 +1,22 @@
+.checkout-input {
+  background: white;
+  border: none;
+  border-radius: 12px;
+  padding: 8px 10px;
+  color: #000000;
+  font-size: 15px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.checkout-input::placeholder {
+  color: #7D0033;
+  opacity: 0.7;
+}
+
+.checkout-error {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 12px;
+  margin: 4px 0 0 8px;
+}

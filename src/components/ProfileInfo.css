@@ -1,0 +1,62 @@
+.profile-info {
+  background-color: #7D0033;
+  border-radius: 35px;
+  padding: 40px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 32px;
+}
+
+.profile-name {
+  color: white;
+  font-size: 28px;
+  margin: 0;
+  margin-left: 40px;
+}
+
+.profile-details {
+  display: flex;
+  margin-left: 40px;
+  gap: 48px;
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-label {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+  margin: 0;
+}
+
+.profile-value {
+  color: white;
+  font-size: 15px;
+  margin: 0;
+}
+
+.profile-logout {
+  border: none;
+  background-color: white;
+  color: #7D0033;
+  padding: 10px 30px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+.profile-logout:hover {
+  background-color: rgb(230, 230, 230);
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

@@ -1,0 +1,49 @@
+.shop-category {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 32px;
+  gap: 24px;
+}
+
+.shop-category-title {
+  color: #7D0033;
+  font-size: 36px;
+  margin: 0;
+  margin-bottom: 0.5em;
+}
+
+.shop-category-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.category-btn {
+  background-color: #FFF6EF;
+  color: #7D0033;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 80px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.category-btn.active {
+  background-color: #7D0033;
+  color: white;
+}
+
+.shop-category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  width: 100%;
+  margin-top: 32px;
+}
+
+.shop-category-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}

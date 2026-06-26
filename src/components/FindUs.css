@@ -1,0 +1,29 @@
+.find-us {
+  padding: 48px 32px 20px 32px;
+}
+
+.find-us-title {
+  color: #7D0033;
+  font-size: 36px;
+  margin: 0 0 16px;
+}
+
+.find-us-map {
+  background-color: #FFF6EF;
+  border-radius: 20px;
+  height: 300px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.find-us-pin {
+  font-size: 30px;
+  color: #7D0033;
+}
+
+.find-us-img {
+  width: 60px;
+
+}

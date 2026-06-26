@@ -1,0 +1,25 @@
+.hero {
+  display: flex;
+   position: relative;
+  width: 100%;
+  height: 100vh;
+  background-color: #7D0033;
+  overflow: hidden;
+  box-sizing: border-box;
+  gap: 12px;
+}
+
+.hero img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 37px;
+}
+
+.Selena{
+    padding: 12px 0px 12px 12px;
+}
+
+.RareBeauty{
+    padding: 12px 12px 12px 0px;
+}

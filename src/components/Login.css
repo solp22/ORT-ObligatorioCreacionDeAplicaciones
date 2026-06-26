@@ -1,0 +1,103 @@
+.login-bg {
+  width: 100vw;
+  height: 100vh;
+  background-color: #7D0033;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.login-card {
+  background-color: #fdf5f0;
+  border-radius: 24px;
+  padding: 64px 80px;
+  width: 100%;           
+  height: 100%;          
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  box-sizing: border-box;
+}
+
+.login-toggle,
+.login-fields,
+.login-card .primary-btn {
+  max-width: 430px;    
+  width: 100%;
+}
+
+.login-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.login-logo img {
+  width: 200px;
+}
+
+.login-logo span {
+  font-size: 22px;
+  font-weight: 700;
+  color: #7D0033;
+}
+
+.login-toggle {
+  display: flex;
+  width: 100%;
+  background-color: #7D0033;
+  border: 2px solid #7D0033;
+  border-radius: 14px;
+  padding: 4px;              
+  box-sizing: border-box;
+  gap: 4px;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background-color: #7D0033;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 10px;      
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.toggle-btn.active {
+  background-color: #fdf5f0;
+  color: #7D0033;
+}
+
+.login-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 100%;
+}
+
+.field-wrapper {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.field-wrapper.visible {
+  max-height: 120px;
+  opacity: 1;
+}
+
+.field-error {
+  color: #7D0033;
+  font-size: 12px;
+  margin: 4px 0 0 4px;
+}

@@ -1,0 +1,21 @@
+.bestsellers {
+  padding: 90px 32px 32px 32px;
+}
+
+.bestsellers-title {
+  color: #7D0033;
+  font-size: 36px;
+  margin: 0 0 24px;
+}
+
+.bestsellers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.bestsellers-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+}

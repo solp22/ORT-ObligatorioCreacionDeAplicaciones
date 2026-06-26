@@ -1,0 +1,22 @@
+.checkout-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkout-section-title {
+  color: white;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.checkout-section-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.checkout-row {
+  display: flex;
+  gap: 10px;
+}

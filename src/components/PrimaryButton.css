@@ -1,0 +1,25 @@
+.primary-btn {
+  width: 100%;
+  background-color: #7D0033;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.primary-btn:hover {
+  background-color: #580023;
+}
+
+.primary-btn.dark {
+  background-color: #580023;
+  transition: background-color 0.3s ease;
+}
+
+.primary-btn.dark:hover {
+  background-color: white;
+  color: #580023;
+}
